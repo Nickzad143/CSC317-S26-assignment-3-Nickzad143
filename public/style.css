@@ -1,0 +1,10 @@
+body {                             /* body = selector (HTML element) */
+  font-family: Arial, sans-serif;  /* font-family = property, sets text style */
+  padding: 20px;                   /* padding = property, space inside element */
+}
+
+canvas {                           /* canvas = selector (HTML element) */
+  border: 5px solid darkred;       /* border = property, 5px solid darkred = value */
+  display: block;                  /* display = property, block = value (full width) */
+  margin-top: 10px;                /* margin-top = property, space above element */
+}
